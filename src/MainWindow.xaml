@@ -1,0 +1,23 @@
+<Window x:Class="TahoeControlCenter.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="TahoeControlCenter_HostWindow"
+        Width="349"
+        SizeToContent="Height"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        ClipToBounds="False"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True">
+    <Grid x:Name="RootCanvas" Margin="18,12,18,18" Background="Transparent" ClipToBounds="False">
+        <!-- Main Grid View -->
+        <StackPanel x:Name="MainLayoutPanel" Orientation="Vertical" ClipToBounds="False" />
+
+        <!-- Inline Expandable Drawer View (Bluetooth, Projeção, Entrada Monitor, Áudio) -->
+        <Grid x:Name="DrawerOverlay" Visibility="Collapsed" ClipToBounds="False" />
+    </Grid>
+</Window>

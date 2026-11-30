@@ -1,0 +1,11 @@
+bin/
+obj/
+releases/
+out/
+.vs/
+*.user
+*.pdb
+*.log
+*.tmp
+layout.json
+config.ini.bak
